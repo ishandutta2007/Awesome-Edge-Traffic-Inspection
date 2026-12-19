@@ -56,78 +56,78 @@ The global **Network Detection and Response (NDR)** market is valued at approxim
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Netdata (`netdata/netdata`)](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+- **[Netdata (`netdata/netdata`)](https://github.com/netdata/netdata)** [![GitHub_Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   Real-time, zero-configuration open-source monitoring agent featuring eBPF socket/connection tracking, softIRQ packet-drop diagnostics, and per-second interface throughput graphs.
 
-- **[Cilium & Hubble (`cilium/cilium`)](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+- **[Cilium & Hubble (`cilium/cilium`)](https://github.com/cilium/cilium)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
   CNCF eBPF-based networking, observability, and security platform (with Hubble) providing deep L3/L4/L7 visibility into Kubernetes pod, DNS, HTTP, and gRPC traffic flows with zero sidecars.
 
-- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Modern, collaborative open-source Intrusion Prevention System (IPS) analyzing edge proxy, firewall, and service logs to block malicious IPs across Linux, Cloudflare, and NGINX.
 
-- **[Wireshark & TShark (`wireshark/wireshark`)](https://github.com/wireshark/wireshark)** [![GitHub stars](https://img.shields.io/github/stars/wireshark/wireshark?style=social&color=white)](https://github.com/wireshark/wireshark/stargazers)  
+- **[Wireshark & TShark (`wireshark/wireshark`)](https://github.com/wireshark/wireshark)** [![GitHub_Stars](https://img.shields.io/github/stars/wireshark/wireshark?style=social&color=white)](https://github.com/wireshark/wireshark/stargazers)  
   World's foremost open-source network protocol analyzer for interactive and CLI deep packet inspection across thousands of wire and wireless protocols.
 
-- **[ntopng (`ntop/ntopng`)](https://github.com/ntop/ntopng)** [![GitHub stars](https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white)](https://github.com/ntop/ntopng/stargazers)  
+- **[ntopng (`ntop/ntopng`)](https://github.com/ntop/ntopng)** [![GitHub_Stars](https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white)](https://github.com/ntop/ntopng/stargazers)  
   High-speed open-source web-based network traffic probe and flow analyzer providing real-time L7 application visibility, behavioral security checks, and historical traffic charts.
 
-- **[Zeek (`zeek/zeek`)](https://github.com/zeek/zeek)** [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
+- **[Zeek (`zeek/zeek`)](https://github.com/zeek/zeek)** [![GitHub_Stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
   Flagship open-source network security monitor (NSM) that passively inspects live wire traffic and outputs rich, structured protocol logs (HTTP, DNS, TLS/JA4, SMB, SSH, Conn) for threat hunting.
 
-- **[Coroot (`coroot/coroot`)](https://github.com/coroot/coroot)** [![GitHub stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers)  
+- **[Coroot (`coroot/coroot`)](https://github.com/coroot/coroot)** [![GitHub_Stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers)  
   Open-source eBPF observability tool automatically mapping real-time service-to-service network traffic, cross-AZ bandwidth, and latency anomalies without code instrumentation.
 
-- **[Arkime (`arkime/arkime`)](https://github.com/arkime/arkime)** [![GitHub stars](https://img.shields.io/github/stars/arkime/arkime?style=social&color=white)](https://github.com/arkime/arkime/stargazers)  
+- **[Arkime (`arkime/arkime`)](https://github.com/arkime/arkime)** [![GitHub_Stars](https://img.shields.io/github/stars/arkime/arkime?style=social&color=white)](https://github.com/arkime/arkime/stargazers)  
   Large-scale, open-source indexed packet capture (PCAP) and search system enabling SecOps teams to store, search, and export full network sessions via an intuitive web interface.
 
-- **[Suricata (`OISF/suricata`)](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+- **[Suricata (`OISF/suricata`)](https://github.com/OISF/suricata)** [![GitHub_Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
   High-performance, multi-threaded open-source Network IDS, IPS, and Network Security Monitoring engine featuring hardware acceleration, Lua scripting, and full EVE JSON output.
 
-- **[Tetragon (`cilium/tetragon`)](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+- **[Tetragon (`cilium/tetragon`)](https://github.com/cilium/tetragon)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
   CNCF open-source eBPF-based Security Observability and Runtime Enforcement engine inspecting kernel-level socket connections, process executions, and file access in real time.
 
-- **[Security Onion (`Security-Onion-Solutions/securityonion`)](https://github.com/Security-Onion-Solutions/securityonion)** [![GitHub stars](https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=social&color=white)](https://github.com/Security-Onion-Solutions/securityonion/stargazers)  
+- **[Security Onion (`Security-Onion-Solutions/securityonion`)](https://github.com/Security-Onion-Solutions/securityonion)** [![GitHub_Stars](https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=social&color=white)](https://github.com/Security-Onion-Solutions/securityonion/stargazers)  
   All-in-one open-source Linux platform for threat hunting, enterprise security monitoring, and log management integrating Suricata, Zeek, Wazuh, and Elastic/OpenSearch.
 
-- **[nDPI (`ntop/nDPI`)](https://github.com/ntop/nDPI)** [![GitHub stars](https://img.shields.io/github/stars/ntop/nDPI?style=social&color=white)](https://github.com/ntop/nDPI/stargazers)  
+- **[nDPI (`ntop/nDPI`)](https://github.com/ntop/nDPI)** [![GitHub_Stars](https://img.shields.io/github/stars/ntop/nDPI?style=social&color=white)](https://github.com/ntop/nDPI/stargazers)  
   Leading open-source Deep Packet Inspection (DPI) library written in C capable of identifying 400+ network protocols and encrypted applications (QUIC, TLS, WireGuard, BitTorrent) on the fly.
 
-- **[DPDK (`DPDK/dpdk`)](https://github.com/DPDK/dpdk)** [![GitHub stars](https://img.shields.io/github/stars/DPDK/dpdk?style=social&color=white)](https://github.com/DPDK/dpdk/stargazers)  
+- **[DPDK (`DPDK/dpdk`)](https://github.com/DPDK/dpdk)** [![GitHub_Stars](https://img.shields.io/github/stars/DPDK/dpdk?style=social&color=white)](https://github.com/DPDK/dpdk/stargazers)  
   Open-source kernel-bypass packet processing libraries enabling Suricata, Zeek, and custom DPI probes to inspect 100Gbps+ line-rate traffic.
 
-- **[Snort 3 (`snort3/snort3`)](https://github.com/snort3/snort3)** [![GitHub stars](https://img.shields.io/github/stars/snort3/snort3?style=social&color=white)](https://github.com/snort3/snort3/stargazers)  
+- **[Snort 3 (`snort3/snort3`)](https://github.com/snort3/snort3)** [![GitHub_Stars](https://img.shields.io/github/stars/snort3/snort3?style=social&color=white)](https://github.com/snort3/snort3/stargazers)  
   Industry-standard open-source Intrusion Detection and Prevention System featuring a multi-threaded architecture, deep packet inspection rules, and inline traffic blocking.
 
-- **[tcpdump (`the-tcpdump-group/tcpdump`)](https://github.com/the-tcpdump-group/tcpdump)** [![GitHub stars](https://img.shields.io/github/stars/the-tcpdump-group/tcpdump?style=social&color=white)](https://github.com/the-tcpdump-group/tcpdump/stargazers)  
+- **[tcpdump (`the-tcpdump-group/tcpdump`)](https://github.com/the-tcpdump-group/tcpdump)** [![GitHub_Stars](https://img.shields.io/github/stars/the-tcpdump-group/tcpdump?style=social&color=white)](https://github.com/the-tcpdump-group/tcpdump/stargazers)  
   Foundational, ubiquitous open-source command-line packet analyzer and capture library used on virtually every Linux/BSD edge router and server for raw traffic diagnostics.
 
-- **[Retina (`microsoft/retina`)](https://github.com/microsoft/retina)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/retina?style=social&color=white)](https://github.com/microsoft/retina/stargazers)  
+- **[Retina (`microsoft/retina`)](https://github.com/microsoft/retina)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/retina?style=social&color=white)](https://github.com/microsoft/retina/stargazers)  
   Cloud-native, eBPF-powered open-source distributed network observability platform for Kubernetes capturing packet drops, TCP retransmissions, DNS errors, and flow metrics.
 
-- **[Akvorado (`akvorado/akvorado`)](https://github.com/akvorado/akvorado)** [![GitHub stars](https://img.shields.io/github/stars/akvorado/akvorado?style=social&color=white)](https://github.com/akvorado/akvorado/stargazers)  
+- **[Akvorado (`akvorado/akvorado`)](https://github.com/akvorado/akvorado)** [![GitHub_Stars](https://img.shields.io/github/stars/akvorado/akvorado?style=social&color=white)](https://github.com/akvorado/akvorado/stargazers)  
   Modern, high-throughput open-source flow collector, enricher, and visualizer written in Go and backed by ClickHouse and Kafka for inspecting NetFlow, IPFIX, and sFlow edge traffic.
 
-- **[Kismet (`kismetwireless/kismet`)](https://github.com/kismetwireless/kismet)** [![GitHub stars](https://img.shields.io/github/stars/kismetwireless/kismet?style=social&color=white)](https://github.com/kismetwireless/kismet/stargazers)  
+- **[Kismet (`kismetwireless/kismet`)](https://github.com/kismetwireless/kismet)** [![GitHub_Stars](https://img.shields.io/github/stars/kismetwireless/kismet?style=social&color=white)](https://github.com/kismetwireless/kismet/stargazers)  
   Open-source wireless network and device detector, sniffer, wardriving tool, and WIDS (Wireless Intrusion Detection System) supporting Wi-Fi, Bluetooth, SDR, and Zigbee traffic.
 
-- **[pmacct (`pmacct/pmacct`)](https://github.com/pmacct/pmacct)** [![GitHub stars](https://img.shields.io/github/stars/pmacct/pmacct?style=social&color=white)](https://github.com/pmacct/pmacct/stargazers)  
+- **[pmacct (`pmacct/pmacct`)](https://github.com/pmacct/pmacct)** [![GitHub_Stars](https://img.shields.io/github/stars/pmacct/pmacct?style=social&color=white)](https://github.com/pmacct/pmacct/stargazers)  
   Versatile open-source network telemetry collector supporting NetFlow, IPFIX, sFlow, BGP, BMP, and streaming telemetry for edge routing and ISP traffic accounting.
 
-- **[nfdump (`phaag/nfdump`)](https://github.com/phaag/nfdump)** [![GitHub stars](https://img.shields.io/github/stars/phaag/nfdump?style=social&color=white)](https://github.com/phaag/nfdump/stargazers)  
+- **[nfdump (`phaag/nfdump`)](https://github.com/phaag/nfdump)** [![GitHub_Stars](https://img.shields.io/github/stars/phaag/nfdump?style=social&color=white)](https://github.com/phaag/nfdump/stargazers)  
   Fast, lightweight open-source NetFlow/sFlow/IPFIX collector and analysis toolset for capturing, filtering, and aggregating high-volume edge flow records.
 
-- **[XDP-Tools (`xdp-project/xdp-tools`)](https://github.com/xdp-project/xdp-tools)** [![GitHub stars](https://img.shields.io/github/stars/xdp-project/xdp-tools?style=social&color=white)](https://github.com/xdp-project/xdp-tools/stargazers)  
+- **[XDP-Tools (`xdp-project/xdp-tools`)](https://github.com/xdp-project/xdp-tools)** [![GitHub_Stars](https://img.shields.io/github/stars/xdp-project/xdp-tools?style=social&color=white)](https://github.com/xdp-project/xdp-tools/stargazers)  
   Open-source utilities and libraries for building eXpress Data Path (XDP) eBPF programs that inspect and drop malicious packets directly in the NIC driver.
 
-- **[GoFlow2 (`netsampler/goflow2`)](https://github.com/netsampler/goflow2)** [![GitHub stars](https://img.shields.io/github/stars/netsampler/goflow2?style=social&color=white)](https://github.com/netsampler/goflow2/stargazers)  
+- **[GoFlow2 (`netsampler/goflow2`)](https://github.com/netsampler/goflow2)** [![GitHub_Stars](https://img.shields.io/github/stars/netsampler/goflow2?style=social&color=white)](https://github.com/netsampler/goflow2/stargazers)  
   High-performance, scalable NetFlow/IPFIX/sFlow collector written in Go (originally by Cloudflare) outputting structured Protobuf/JSON messages to Kafka.
 
-- **[RITA (`activecm/rita`)](https://github.com/activecm/rita)** [![GitHub stars](https://img.shields.io/github/stars/activecm/rita?style=social&color=white)](https://github.com/activecm/rita/stargazers)  
+- **[RITA (`activecm/rita`)](https://github.com/activecm/rita)** [![GitHub_Stars](https://img.shields.io/github/stars/activecm/rita?style=social&color=white)](https://github.com/activecm/rita/stargazers)  
   Open-source threat-hunting framework written in Go that ingests Zeek network logs to detect C2 beaconing, DNS tunneling, and long-connection exfiltration patterns.
 
-- **[Malcolm (`idaholab/Malcolm`)](https://github.com/idaholab/Malcolm)** [![GitHub stars](https://img.shields.io/github/stars/idaholab/Malcolm?style=social&color=white)](https://github.com/idaholab/Malcolm/stargazers)  
+- **[Malcolm (`idaholab/Malcolm`)](https://github.com/idaholab/Malcolm)** [![GitHub_Stars](https://img.shields.io/github/stars/idaholab/Malcolm?style=social&color=white)](https://github.com/idaholab/Malcolm/stargazers)  
   Powerful, easily deployable open-source network traffic analysis tool suite combining Zeek, Suricata, Arkime, and OpenSearch Dashboards for full-packet & flow forensics.
 
 ---
